@@ -8,7 +8,7 @@
 ![Último commit](https://img.shields.io/github/last-commit/klerithx2/legion-del-mal)
 ![Licencia](https://img.shields.io/github/license/klerithx2/legion-del-mal?cacheSeconds=60)
 
-# 🦹‍♂️ La Legión del Mal - Desde Local!!
+# 🦹‍♂️ La Legión del Mal - Desde Local
 
 ### Es un grupo dedicado a aprender Git + Github
 
